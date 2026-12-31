@@ -1,0 +1,23 @@
+{
+  "name": "GearX Admin Panel",
+  "short_name": "Trendy Admin",
+  "start_url": "/admin/dashboard",
+  "scope": "/admin/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#F5A900",
+  "icons": [
+    {
+      "src": "/images/about.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/about.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

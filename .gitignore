@@ -1,0 +1,14 @@
+.env
+/vendor/
+/node_modules/
+/public/build/
+/public/storage
+/storage/**
+!/storage/**/
+!/storage/**/.gitignore
+/bootstrap/cache/*.php
+*.sqlite
+*.zip
+*.log
+*.sql
+.env.production.example

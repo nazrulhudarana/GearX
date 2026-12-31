@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /checkout
+Disallow: /cart
+Disallow: /my-account
+Disallow: /account
+Disallow: /login
+Disallow: /logout
+Disallow: /order-success/
+Disallow: /search
+Disallow: /lang/
+Disallow: /bkash/
+
+Sitemap: https://gearx.com/sitemap.xml
